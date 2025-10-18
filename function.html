@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <button onclick="add()">Addition</button>
+    <!-- <button onclick="alert('Ali')">Addition</button> -->
+
+    <button onclick="tableNo()">Tables</button>
+    <script>
+        function text_show(){
+            let name = prompt("Enter Your Name");
+            alert("Hello " + name);
+        }
+        text_show();
+        function add(){
+            let a = parseInt(prompt("Enter First Value"));
+            let b = parseInt(prompt("Enter Second Value"));
+
+            document.write("Addtion : "+ (a + b));
+        }
+        function tableNo(){
+            let table_no = parseInt(prompt("Table No "));
+
+            for(let i = 1; i<=20; i++){
+                document.write(table_no + " * " + i + " = " + table_no*i + "<br>");
+            }
+        }
+
+
+     
+      
+    
+      
+
+
+
+    </script>
+    
+</body>
+</html>
