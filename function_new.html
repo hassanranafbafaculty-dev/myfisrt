@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <button onclick="even_number()">Click</button>
+
+
+   <script>
+       function even_number(){
+          for(let i = 0; i<=50; i++){
+           if(i%2==0){
+               document.write("This Value is Even : " + i + "<br>");
+           }
+         }
+          for(let i = 0; i<=50; i++){
+           if(i%2==1){
+               document.write("This Value is Odd : " + i + "<br>");
+           }
+         }
+       }
+
+
+    //    let name = prompt("Enter Name");
+
+    //    function display_name(name){
+    //       alert("Welcome : " + name);
+    //    }
+    //    display_name(name);
+
+       let num1 = parseInt(prompt("Enter First Value"));
+       let opt = prompt("Enter Operators (+ - * /)");
+       let num2 = parseInt(prompt("Enter Second Value")); 
+
+    function calculation(a,opt,b){
+        if(opt=="+"){
+          document.write("Calculation : " + (a+b));
+        }
+        else if(opt=="-"){
+          document.write("Calculation : " + (a-b));
+        }
+        else if(opt=="*"){
+          document.write("Calculation : " + (a*b));
+        }
+        else if(opt=="/"){
+          document.write("Calculation : " + (a/b));
+        }
+        else {
+            document.write("Invaid Values");
+        }
+    }
+
+    calculation(num1,opt,num2);
+
+
+
+       
+
+
+     
+
+
+    </script>
+    
+</body>
+</html>
